@@ -18,7 +18,7 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
     - name: Run Playwright tests
-      run: npm run test_demo_cr_hd
+      run: npm run test_demo_cr_hl
       env:
         SECRET_KEY: "wish"
     - uses: actions/upload-artifact@v4
