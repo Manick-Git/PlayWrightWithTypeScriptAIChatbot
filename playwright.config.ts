@@ -21,7 +21,7 @@ export default defineConfig({
   globalTimeout: 3600000, // 1 hour for the entire suite
   timeout: 60000, // 60 seconds
   expect: { timeout: 10000 }, // 10 seconds
-  testDir: './tests/',
+  testDir: './tests/ui-tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
