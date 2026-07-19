@@ -18,6 +18,8 @@ export class ChatbotPage{
     readonly restartButton: Locator;
     readonly reportMissingPointsButton: Locator;
     readonly somethingElseButton: Locator;
+    readonly loginIssuesText: Locator;
+    readonly restartText: Locator;
 
     constructor(page: Page){
         this.page = page;
@@ -37,7 +39,7 @@ export class ChatbotPage{
         this.restartButton = page.getByLabel('Suggested actions').getByRole('button', { name: 'Restart' });
         this.reportMissingPointsButton = page.getByLabel('Suggested actions').getByRole('button', { name: 'Report missing points' });
         this.somethingElseButton = page.getByLabel('Suggested actions').getByRole('button', { name: 'Something else' });
-    
-    
+        this.loginIssuesText = page.getByLabel('Bot H said:It looks like you’').getByText('It looks like you’re having a')
+        this.restartText = page.getByText('How can I help you?', { exact: true });
     }
 }

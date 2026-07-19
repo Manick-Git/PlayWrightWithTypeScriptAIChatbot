@@ -1,4 +1,4 @@
-import {test, expect} from '../../fixtures/hooks-fixture';
+import {test, expect} from '../../fixtures/hooks-fixture.js';
 
 /*test('AI chatbot functionality', {tag: ['@UI','@UAT'],
       annotation:{

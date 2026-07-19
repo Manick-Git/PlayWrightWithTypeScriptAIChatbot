@@ -36,7 +36,7 @@ export default defineConfig({
   use: {
     actionTimeout: 20000,     // 20 seconds for actions
     navigationTimeout: 30000, // 30 seconds for navigations
-    viewport: { width: 1366, height: 768 },
+    viewport: { width: 1280, height: 720 },
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 

@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",          // 👈 Tells TS you are using modern ES Modules
+    "moduleResolution": "NodeNext",  // 👈 Ensures imports find the right files
+    "esModuleInterop": true,
+    "allowJs": true,
+    "strict": false,
+    "types": ["node"],              // 👈 Loads the Node.js definitions you installed
+    "outDir": "./dist" 
+  },
+  "exclude": ["node_modules", "dist"]
+}
