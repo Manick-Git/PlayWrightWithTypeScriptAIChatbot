@@ -1,4 +1,4 @@
-import {test} from '../../fixtures/common-fixture';
+import {test} from '../fixtures/common-fixture';
 import {expect} from '@playwright/test';
 
 test('global setup for Auto Login', async ({ page, loginPage, dashboardPage, commonUtils }) => {
@@ -13,7 +13,7 @@ test('global setup for Auto Login', async ({ page, loginPage, dashboardPage, com
     await loginPage.navigate();
     await loginPage.login(decryptedUserName, decryptedPassword);
     //await page.waitForURL(process.env.BASE_URL! + 'web/index.php/dashboard/index');
-    await page.waitForURL('https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index');
+    //await page.waitForURL('/web/index.php/dashboard/index');
     await expect(dashboardPage.dashboardHeading).toHaveText('Dashboard');
     await page.context().storageState({ 
         path: './playwright/.auth/auth.json' 

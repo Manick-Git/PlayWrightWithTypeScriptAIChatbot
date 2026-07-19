@@ -8,19 +8,23 @@ export class LoginPage {
     readonly login_button: Locator;
     readonly header: Locator;
     readonly InvalidCredentialsAlertMessage: Locator;
+    readonly phoneNumber_email_textbox: Locator;
 
     constructor(page : Page) {
         this.page = page;
         this.username_textbox = page.getByRole('textbox', { name: 'Username' });
+        this.phoneNumber_email_textbox = page.getByRole('textbox', { name: 'Phone Number or Email Address' });
         this.password_textbox = page.getByRole('textbox', { name: 'Password' });
-        this.login_button = page.getByRole('button', { name: 'Login' });
-        this.header = page.getByRole('heading', { name: 'Login' });
+        this.login_button = page.getByRole('button', { name: 'Log in' });
+        this.header = page.getByRole('heading', { name: 'Log in' });
         this.InvalidCredentialsAlertMessage = page.getByRole('alert');
     }
 
-async navigate() {  
-    await this.page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
+async navigate() {
+    await this.page.goto(process.env.BASE_URL || 'https://www.winndixie.com/');
 }
+
+
 
 async login(username : string, password : string) {
         await this.username_textbox.fill(username);

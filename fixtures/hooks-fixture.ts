@@ -6,7 +6,9 @@ type HooksFixturesType = {
 };
 
 export const test = baseTest.extend<HooksFixturesType>({
-    gotoUrl: async ({ loginPage } : { loginPage: any }, use : any) => {
+    gotoUrl: async ({ loginPage, context } : { loginPage: any, context: any }, use : any) => {
+        await context.grantPermissions(['geolocation']);
+        await context.setGeolocation({ latitude: 30.332184, longitude: -81.655651 });
         await loginPage.navigate();
         await use();
     },

@@ -6,6 +6,8 @@ import { UserPage } from '../pages/UserPage';
 import { DashboardPage } from '../pages/DashboardPage';
 import { LeftNavigationPage } from '../pages/LeftNavigationPage';
 import { PimPage } from '../pages/PimPage';
+import { ContactUsPage } from '../pages/ContactUspage';
+import { ChatbotPage } from '../pages/ChatbotPage';
 
 type POMFixturesType = {
     loginPage: LoginPage;
@@ -15,6 +17,8 @@ type POMFixturesType = {
     dashboardPage: DashboardPage;
     leftNavigationPage: LeftNavigationPage;
     pimPage: PimPage;
+    contactUsPage: ContactUsPage;
+    chatbotPage: ChatbotPage;
 };
 
 export const test = baseTest.extend<POMFixturesType>({
@@ -46,6 +50,14 @@ export const test = baseTest.extend<POMFixturesType>({
     pimPage: async({ page }, use) => {
         const pimPage = new PimPage(page);
         await use(pimPage);
+    },
+    contactUsPage: async({ page }, use) => {
+        const contactUsPage = new ContactUsPage(page);
+        await use(contactUsPage);
+    },
+    chatbotPage: async({ page }, use) => {
+        const chatbotPage = new ChatbotPage(page);
+        await use(chatbotPage);
     }
 });
  

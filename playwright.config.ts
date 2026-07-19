@@ -35,7 +35,8 @@ export default defineConfig({
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     actionTimeout: 20000,     // 20 seconds for actions
-    navigationTimeout: 20000, // 20 seconds for navigations
+    navigationTimeout: 30000, // 30 seconds for navigations
+    viewport: { width: 1366, height: 768 },
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 
@@ -47,15 +48,15 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-    {
+    /*{
       name: 'Setup',
       testMatch: 'global.setup.ts',
-    },
+    }, */
     {
       name: 'chromium',
-      dependencies: ["Setup"],
+      //dependencies: ["Setup"],
       use: { ...devices['Desktop Chrome'],
-        storageState: './playwright/.auth/auth.json',
+        //storageState: './playwright/.auth/auth.json',
        },
     },
     {
