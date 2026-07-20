@@ -1,7 +1,9 @@
 import {test, expect} from '../../fixtures/hooks-fixture.js';
+//import { buttonClickActions } from '../../utils/commonUtils.js';
 import XLSX from 'xlsx';
 import path from 'path';
 import { fileURLToPath } from 'url';
+//import commonUtils from '../../utils/commonUtils.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -19,7 +21,7 @@ test('AI chatbot functionality - Trigger phrase from excel validation', {tag: ['
       annotation:{
     type: 'Test Case Link',
     description: 'https://dev.azure.com/'
-  }}, async( { context, loginPage, contactUsPage, homePage, chatbotPage, page}) => {
+  }}, async( { commonUtils, context, loginPage, contactUsPage, homePage, chatbotPage, page}) => {
 
     await test.step("Open AI Chatbot", async() =>{
 
@@ -61,6 +63,8 @@ test('AI chatbot functionality - Trigger phrase from excel validation', {tag: ['
             //await chatbotPage.getByRole('feed').screenshot({ path: `screenshots/${tptext}_${buttonName}.png` });  
             // Asserts that the button is present and visible
             await expect.soft(chatButton).toBeVisible({ timeout: 5000 });
+
+            await commonUtils.buttonClickActions(buttonName, chatbotPage, loginPage, contactUsPage, page);
 
           }
         }

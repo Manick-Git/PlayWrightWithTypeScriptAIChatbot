@@ -1,4 +1,4 @@
-import {test, expect} from '../fixtures/hooks-fixture';
+import {test, expect} from '../fixtures/hooks-fixture.js';
 import loginMuduleData from '../data/ui-data/login-module-data.json' with { type : 'json'};
 
 test.use({

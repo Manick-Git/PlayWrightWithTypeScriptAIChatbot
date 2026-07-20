@@ -1,13 +1,13 @@
 import {test as baseTest} from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage';
-import { CartPage } from '../pages/CartPage';
-import { HomePage } from '../pages/HomePage';
-import { UserPage } from '../pages/UserPage';
-import { DashboardPage } from '../pages/DashboardPage';
-import { LeftNavigationPage } from '../pages/LeftNavigationPage';
-import { PimPage } from '../pages/PimPage';
-import { ContactUsPage } from '../pages/ContactUspage';
-import { ChatbotPage } from '../pages/ChatbotPage';
+import { LoginPage } from '../pages/LoginPage.js';
+import { CartPage } from '../pages/CartPage.js';
+import { HomePage } from '../pages/HomePage.js';
+import { UserPage } from '../pages/UserPage.js';
+import { DashboardPage } from '../pages/DashboardPage.js';
+import { LeftNavigationPage } from '../pages/LeftNavigationPage.js';
+import { PimPage } from '../pages/PimPage.js';
+import { ContactUsPage } from '../pages/ContactUsPage.js';
+import { ChatbotPage } from '../pages/ChatbotPage.js';
 
 type POMFixturesType = {
     loginPage: LoginPage;

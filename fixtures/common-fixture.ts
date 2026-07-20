@@ -1,6 +1,6 @@
-import {test as baseTest} from "../fixtures/pom-fixture";
-import CommonApiUtils from "../utils/commonApiUtils";
-import commonUtils from "../utils/commonUtils";
+import {test as baseTest} from "../fixtures/pom-fixture.js";
+import CommonApiUtils from "../utils/commonApiUtils.js";
+import commonUtils from "../utils/commonUtils.js";
 
 
 type CommonFixturesType = {
